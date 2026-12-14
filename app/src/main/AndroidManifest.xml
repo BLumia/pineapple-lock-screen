@@ -33,7 +33,6 @@
         <service android:name="net.blumia.pineapple.accessibility.A11yService"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
             android:label="@string/accessibility_service_label"
-            android:isAccessibilityTool="true"
             android:exported="false">
             <meta-data
                 android:name="android.accessibilityservice"
